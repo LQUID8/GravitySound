@@ -26,7 +26,6 @@ dotnet build GravitySound.csproj -c Release
 dotnet build GravitySoundSetup.csproj -c Release
 ```
 
-<<<<<<< HEAD
 =======
 
 <img width="506" height="811" alt="image" src="https://github.com/user-attachments/assets/f6dc1942-2ecc-4bda-b1b2-e8b3ffab2895" />
