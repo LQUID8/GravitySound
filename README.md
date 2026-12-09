@@ -24,12 +24,6 @@ Or with the .NET SDK:
 ```bash
 dotnet build GravitySound.csproj -c Release
 dotnet build GravitySoundSetup.csproj -c Release
-```
-
-=======
 
 <img width="506" height="811" alt="image" src="https://github.com/user-attachments/assets/f6dc1942-2ecc-4bda-b1b2-e8b3ffab2895" />
 <img width="540" height="236" alt="image" src="https://github.com/user-attachments/assets/52f71954-9ab6-403b-8b12-5e9ef18868e3" />
-
-
->>>>>>> 778efaaf8ba719a87aa7dd2d9e57a0dd3483ec57
