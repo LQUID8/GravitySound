@@ -1,9 +1,5 @@
 # Gravity Sound
 
-<img width="341" height="740" alt="image" src="https://github.com/user-attachments/assets/fe0f2aa8-c8a9-4f6f-a523-c3314cd56d8f" /> <img width="500" height="461" alt="image" src="https://github.com/user-attachments/assets/d25d865d-1a24-4c42-aa97-375d6f836cc4" />
-
-
-
 **Developed by LQUID8**  
 Lightweight Windows 10 & Windows 11 per-application volume mixer and drag-and-drop audio output router.
 
@@ -29,4 +25,5 @@ Or with the .NET SDK:
 dotnet build GravitySound.csproj -c Release
 dotnet build GravitySoundSetup.csproj -c Release
 ```
-
+<img width="500" height="461" alt="image" src="https://github.com/user-attachments/assets/d25d865d-1a24-4c42-aa97-375d6f836cc4" />
+<img width="341" height="740" alt="image" src="https://github.com/user-attachments/assets/fe0f2aa8-c8a9-4f6f-a523-c3314cd56d8f" /> 
